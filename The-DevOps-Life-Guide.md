@@ -1,6 +1,6 @@
 # The DevOps Life — Full Guide
 
-> This file contains the complete, self-contained narrative (the 6 personas and 30-point checklist) that previously lived in README.
+> This file contains the complete, self-contained narrative (the 6 personas and 30-point checklist) 
 
 ## Table of Contents
 1. The Librarian (Source Control)
