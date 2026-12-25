@@ -1,6 +1,6 @@
 # Contributing to The DevOps Life
 
-Thank you for helping improve this guide. Small, clear contributions are very welcome — you do not need to be an expert to help.
+Thank you for helping improve this guide. Small, clear contributions are very welcome. You do not need to be an expert to help.
 
 Please keep the tone simple and friendly, use simple English, and do not add statistics, quotes, or personal experiences that you cannot verify.
 
@@ -20,7 +20,7 @@ Please keep the tone simple and friendly, use simple English, and do not add sta
    git checkout -b fix-typo-in-guide
    ```
 
-4. **Make your change.** Keep it small and focused — one idea per pull request is best.
+4. **Make your change.** Keep it small and focused. One idea per pull request is best.
 5. **Commit** with a clear message:
 
    ```bash
@@ -36,7 +36,7 @@ Please keep the tone simple and friendly, use simple English, and do not add sta
 
 7. **Open a pull request.** Go to your fork on GitHub and click **Compare & pull request**. Write a short title and explain what you changed and why. Then click **Create pull request**.
 
-A maintainer will review your pull request. We may ask for small changes — that is normal, and it helps keep the guide clear for beginners.
+A maintainer will review your pull request. We may ask for small changes. That is normal, and it helps keep the guide clear for beginners.
 
 ## Ideas for a first contribution
 

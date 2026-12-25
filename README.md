@@ -1,6 +1,6 @@
 # The DevOps Life
 
-In my 10 years of experience, I’ve distilled the daily life of a DevOps engineer—beyond buzzwords and tool lists. It’s the craft of building reliable delivery systems, running safe deployments, and keeping production healthy.
+In my 10 years of experience, I’ve distilled the daily life of a DevOps engineer, beyond buzzwords and tool lists. It’s the craft of building reliable delivery systems, running safe deployments, and keeping production healthy.
 
 This repo explains what a DevOps engineer actually does every day. It breaks the job into 30 core responsibilities, grouped into six simple personas, with real-world scenarios and a checklist you can use to audit your own skills.
 
@@ -15,12 +15,12 @@ If you want the full story, real-world scenarios, and a 30‑point checklist org
 
 ## The six personas
 
-1. [📚 The Librarian (Source Control)](The-DevOps-Life-Guide.md#librarian) — keep the code organized and safe.
-2. [🤖 The Robot Builder (Continuous Integration)](The-DevOps-Life-Guide.md#robot-builder) — build robots that build and test the software.
-3. [🏗️ The Architect (Infrastructure as Code)](The-DevOps-Life-Guide.md#architect) — write code that creates servers and networks.
-4. [🚦 The Traffic Controller (Deployment)](The-DevOps-Life-Guide.md#traffic-controller) — move software to users without crashing the website.
-5. [🛡️ The Bodyguard (Security)](The-DevOps-Life-Guide.md#bodyguard) — build safety into every step.
-6. [🚑 The First Responder (Monitoring & Observability)](The-DevOps-Life-Guide.md#first-responder) — see problems early and fix them fast.
+1. [📚 The Librarian (Source Control)](The-DevOps-Life-Guide.md#librarian): keep the code organized and safe.
+2. [🤖 The Robot Builder (Continuous Integration)](The-DevOps-Life-Guide.md#robot-builder): build robots that build and test the software.
+3. [🏗️ The Architect (Infrastructure as Code)](The-DevOps-Life-Guide.md#architect): write code that creates servers and networks.
+4. [🚦 The Traffic Controller (Deployment)](The-DevOps-Life-Guide.md#traffic-controller): move software to users without crashing the website.
+5. [🛡️ The Bodyguard (Security)](The-DevOps-Life-Guide.md#bodyguard): build safety into every step.
+6. [🚑 The First Responder (Monitoring & Observability)](The-DevOps-Life-Guide.md#first-responder): see problems early and fix them fast.
 
 ## Daily DevOps habits (at a glance)
 
@@ -33,7 +33,7 @@ If you want the full story, real-world scenarios, and a 30‑point checklist org
 
 ## Keep learning
 
-This guide explains the daily job. For the full learning path — what to learn, in what order, with free resources and projects — see my [DevOps Roadmap](https://github.com/anugurthi/devops_roadmap).
+This guide explains the daily job. For the full learning path (what to learn, in what order, with free resources and projects), see my [DevOps Roadmap](https://github.com/anugurthi/devops_roadmap).
 
 ## Contributing
 
