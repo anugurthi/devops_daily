@@ -33,7 +33,7 @@ If you want the full story, real-world scenarios, and a 30‑point checklist org
 
 ## Keep learning
 
-This guide explains the daily job. For the full learning path (what to learn, in what order, with free resources and projects), see my [DevOps Roadmap](https://github.com/anugurthi/devops_roadmap).
+This guide explains the daily job. For the full learning path (what to learn, in what order, with free resources), see my [DevOps Roadmap](https://github.com/anugurthi/devops_roadmap).
 
 ## Contributing
 
@@ -42,4 +42,4 @@ Contributions are welcome. If you spot a mistake, know a better free resource, o
 Read [CONTRIBUTING.md](CONTRIBUTING.md) for how to fork, branch, and open a PR, plus ideas for a first contribution.
 
 #### If you find this useful, please star the repo and follow on GitHub. Your support helps me keep improving this guide.
-#### Feel free to open a Pull Request
+#### Are you a DevOps engineer? Add your own experience. Pick an [open issue](https://github.com/anugurthi/devops_daily/issues) or [open a pull request](CONTRIBUTING.md). Small changes are welcome.
