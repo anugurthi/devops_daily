@@ -36,9 +36,9 @@ Before we automate anything, we must organize the chaos.
 
 Imagine a library where people tear out pages and shove books onto random shelves. That is software development without DevOps. Your first job is to bring order to the code.
 
-- Strategy: Setting up Git branching strategies (like GitFlow or trunk-based) so teams work in parallel without conflict.
-- Administration: Creating and managing repositories on GitHub or GitLab.
-- Quality Control: Configuring strict code review workflows. You ensure no one can push broken code directly to the main branch.
+1. Strategy: Setting up Git branching strategies (like GitFlow or trunk-based) so teams work in parallel without conflict.
+2. Administration: Creating and managing repositories on GitHub or GitLab.
+3. Quality Control: Configuring strict code review workflows. You ensure no one can push broken code directly to the main branch.
 
 Real-World Scenario: A developer accidentally deletes a critical file. Because you set up version control correctly, you can restore it in seconds.
 
@@ -50,12 +50,12 @@ We don't build software by hand anymore. We build robots that build the software
 
 This is the factory floor. Your goal is to ensure that every time a developer saves their work, an automated system picks it up, tests it, and wraps it up.
 
-- Pipeline Architecture: Setting up CI pipelines (Jenkins, GitHub Actions).
-- Automation: Scripting the build process so it happens without human clicking.
-- Containerization: Building Docker/OCI images so the app runs consistently.
-- Automated Testing: Implementing unit and integration tests to catch bugs instantly.
-- Notifications: Setting up Slack/Email triggers. If the build breaks, the team knows instantly.
-- Packaging: Automating the storage of the finished software (artifacts).
+4. Pipeline Architecture: Setting up CI pipelines (Jenkins, GitHub Actions).
+5. Automation: Scripting the build process so it happens without human clicking.
+6. Containerization: Building Docker/OCI images so the app runs consistently.
+7. Automated Testing: Implementing unit and integration tests to catch bugs instantly.
+8. Notifications: Setting up Slack/Email triggers. If the build breaks, the team knows instantly.
+9. Packaging: Automating the storage of the finished software (artifacts).
 
 Real-World Scenario: A developer commits code that works on their laptop but breaks the server. Your automated pipeline catches the error and rejects the code before it causes damage.
 
@@ -67,12 +67,12 @@ Stop clicking buttons. Start writing code.
 
 In the old days, IT staff physically racked servers. Today, you are a cloud architect. You write code that summons servers into existence.
 
-- Configuration: Using tools like Ansible to install software automatically.
-- Infrastructure as Code (IaC): Writing Terraform/CloudFormation scripts to build your network.
-- Provisioning: Creating virtual machines, databases, and cloud resources (AWS/Azure/GCP).
-- Orchestration: Managing Kubernetes clusters to handle massive workloads.
-- Data Safety: Managing storage and automated backup solutions.
-- Auto-Scaling: Configuring the system to add more servers automatically during traffic spikes.
+10. Configuration: Using tools like Ansible to install software automatically.
+11. Infrastructure as Code (IaC): Writing Terraform/CloudFormation scripts to build your network.
+12. Provisioning: Creating virtual machines, databases, and cloud resources (AWS/Azure/GCP).
+13. Orchestration: Managing Kubernetes clusters to handle massive workloads.
+14. Data Safety: Managing storage and automated backup solutions.
+15. Auto-Scaling: Configuring the system to add more servers automatically during traffic spikes.
 
 Real-World Scenario: Your main server crashes completely. Because you used IaC, you run one script and a brand new, identical server spins up in minutes.
 
@@ -84,10 +84,11 @@ The code is built. The servers are ready. How do we go live?
 
 This is where the stress levels rise. Your job is to move the software to the user without crashing the website.
 
-- Environments: Maintaining separate staging (practice) and production (live) environments.
-- Safety Net: Automating rollback procedures. If a new update fails, the system reverts to the old version instantly.
-- Data Integrity: Managing database migrations safely.
-- Release Management: Orchestrating the final push to production.
+16. Environments: Maintaining separate staging (practice) and production (live) environments.
+17. Safety Net: Automating rollback procedures. If a new update fails, the system reverts to the old version instantly.
+18. Data Integrity: Managing database migrations safely.
+19. Release Management: Orchestrating the final push to production.
+20. Release Strategies: Choosing how a new version reaches users. In a rolling release, you replace a few servers at a time. In a blue-green release, you run the new version beside the old one and switch traffic when it is ready. In a canary release, you send a small part of the traffic to the new version first, watch it closely, and then send the rest.
 
 Real-World Scenario: You deploy a new feature, but it contains a critical bug. Instead of panicking, you trigger an automated rollback, and the site is fixed in seconds.
 
@@ -99,11 +100,11 @@ Speed is nothing without safety.
 
 This is known as DevSecOps. You integrate security checks directly into the automation pipeline so that hackers (and accidental leaks) are stopped early.
 
-- Secret Management: Ensuring passwords and API keys are never stored in plain text (Vault, AWS Secrets Manager).
-- Scanning: Automating tools like SonarQube/Snyk/OWASP to scan code and dependencies.
-- Maintenance: Automating system updates and security patching.
-- Access Control: Rigorous user and permission management.
-- Compliance: Keeping logs and reports for auditors.
+21. Secret Management: Ensuring passwords and API keys are never stored in plain text (Vault, AWS Secrets Manager).
+22. Scanning: Automating tools like SonarQube/Snyk/OWASP to scan code and dependencies.
+23. Maintenance: Automating system updates and security patching.
+24. Access Control: Rigorous user and permission management.
+25. Compliance: Keeping logs and reports for auditors.
 
 Real-World Scenario: A developer tries to upload code that contains a known security flaw. Your scanner blocks the upload automatically.
 
@@ -115,10 +116,11 @@ You cannot fix what you cannot see.
 
 Once the software is live, you become the doctor. You build the dashboards that check the heartbeat of the application.
 
-- Health Checks: Monitoring the success rate of deployments.
-- Centralized Logging: Aggregating logs (ELK/Loki) so you can debug errors centrally.
-- Dashboards: Visualizing CPU, memory, latency, and errors in Grafana/DataDog.
-- Alerting: Setting up PagerDuty/Opsgenie to wake up the on-call engineer if the site goes down.
+26. Health Checks: Monitoring the success rate of deployments.
+27. Centralized Logging: Aggregating logs (ELK/Loki) so you can debug errors centrally.
+28. Dashboards: Visualizing CPU, memory, latency, and errors in Grafana/DataDog.
+29. Alerting: Setting up PagerDuty/Opsgenie to wake up the on-call engineer if the site goes down.
+30. Incident Response: Preparing for the day something breaks. You write runbooks (simple step-by-step guides for common problems), set up a fair on-call rota so the team shares the load, and hold blameless post-incident reviews afterwards. The goal is to fix the system, not to blame a person.
 
 Real-World Scenario: Users report the site is slow. You look at your dashboard, see a memory leak, and restart the service before the site crashes completely.
 
