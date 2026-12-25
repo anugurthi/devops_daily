@@ -136,7 +136,7 @@ This is known as DevSecOps. You integrate security checks directly into the auto
 
 Real-World Scenario: A developer tries to upload code that contains a known security flaw. Your scanner blocks the upload automatically.
 
-**Try it yourself:** Search one of your own repositories for passwords or API keys. Move any secret you find into an environment variable or a GitHub secret, and add a `.gitignore` rule so it stays out of Git.
+**Try it yourself:** Search one of your own repositories for passwords or API keys. If you find a real one, revoke it and create a new one first, because the old one stays in the Git history even after you delete it. Then store the new one in an environment variable or a GitHub secret, and add local secret files such as `.env` to `.gitignore`.
 
 **Learn more:**
 - [Secrets Management Cheat Sheet (OWASP)](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)
