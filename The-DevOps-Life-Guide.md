@@ -30,8 +30,9 @@ To make this digestible, I’ve organized the 30 core responsibilities of the ro
 
 ---
 
-## 1. 📚 The Librarian (Source Control)
 <a id="librarian"></a>
+
+## 1. 📚 The Librarian (Source Control)
 Before we automate anything, we must organize the chaos.
 
 Imagine a library where people tear out pages and shove books onto random shelves. That is software development without DevOps. Your first job is to bring order to the code.
@@ -51,8 +52,9 @@ Real-World Scenario: A developer accidentally deletes a critical file. Because y
 
 ---
 
-## 2. 🤖 The Robot Builder (Continuous Integration)
 <a id="robot-builder"></a>
+
+## 2. 🤖 The Robot Builder (Continuous Integration)
 We don't build software by hand anymore. We build robots that build the software.
 
 This is the factory floor. Your goal is to ensure that every time a developer saves their work, an automated system picks it up, tests it, and wraps it up.
@@ -75,8 +77,9 @@ Real-World Scenario: A developer commits code that works on their laptop but bre
 
 ---
 
-## 3. 🏗️ The Architect (Infrastructure as Code)
 <a id="architect"></a>
+
+## 3. 🏗️ The Architect (Infrastructure as Code)
 Stop clicking buttons. Start writing code.
 
 In the old days, IT staff physically racked servers. Today, you are a cloud architect. You write code that summons servers into existence.
@@ -99,8 +102,9 @@ Real-World Scenario: Your main server crashes completely. Because you used IaC, 
 
 ---
 
-## 4. 🚦 The Traffic Controller (Deployment)
 <a id="traffic-controller"></a>
+
+## 4. 🚦 The Traffic Controller (Deployment)
 The code is built. The servers are ready. How do we go live?
 
 This is where the stress levels rise. Your job is to move the software to the user without crashing the website.
@@ -122,8 +126,9 @@ Real-World Scenario: You deploy a new feature, but it contains a critical bug. I
 
 ---
 
-## 5. 🛡️ The Bodyguard (Security)
 <a id="bodyguard"></a>
+
+## 5. 🛡️ The Bodyguard (Security)
 Speed is nothing without safety.
 
 This is known as DevSecOps. You integrate security checks directly into the automation pipeline so that hackers (and accidental leaks) are stopped early.
@@ -145,8 +150,9 @@ Real-World Scenario: A developer tries to upload code that contains a known secu
 
 ---
 
-## 6. 🚑 The First Responder (Monitoring & Observability)
 <a id="first-responder"></a>
+
+## 6. 🚑 The First Responder (Monitoring & Observability)
 You cannot fix what you cannot see.
 
 Once the software is live, you become the doctor. You build the dashboards that check the heartbeat of the application.
@@ -168,8 +174,9 @@ Real-World Scenario: Users report the site is slow. You look at your dashboard, 
 
 ---
 
-## Beyond the 30: Extended Areas to Level Up
 <a id="beyond-the-30"></a>
+
+## Beyond the 30: Extended Areas to Level Up
 DevOps spans many domains. As you grow, layer on these capabilities:
 
 - Platform Engineering: Build golden paths, service catalogs, and self-service.
@@ -186,8 +193,9 @@ DevOps spans many domains. As you grow, layer on these capabilities:
 
 ---
 
-## How to Start (A Practical Path)
 <a id="how-to-start"></a>
+
+## How to Start (A Practical Path)
 1. The Librarian: Learn Git basics, branch strategies, PRs, and code reviews.
 2. The Robot Builder: Create a simple CI pipeline with build + tests + notifications.
 3. The Architect: Write your first Terraform module; provision a small cloud environment.
@@ -199,8 +207,9 @@ Take these steps one at a time. Each small step builds a real skill you can use 
 
 ---
 
-## Quick Checklist (Interview or Self-Audit)
 <a id="quick-checklist"></a>
+
+## Quick Checklist (Interview or Self-Audit)
 
 Use this list to check your skills. It matches the 30 responsibilities above, grouped by persona.
 
